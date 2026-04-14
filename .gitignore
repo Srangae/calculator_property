@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files — NEVER commit secrets
+.env
+
+# Poetry
+poetry.lock       # Uncomment if you do NOT want to pin lock file in VCS
+                  # (recommendation: DO commit poetry.lock for reproducible builds)
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
